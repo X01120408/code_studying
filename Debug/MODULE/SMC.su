@@ -1,0 +1,5 @@
+../MODULE/SMC.c:164:6:SMC_Init	32	static
+../MODULE/SMC.c:173:6:gains_smc_schedule	16	static
+../MODULE/SMC.c:188:7:SMC_Control_Calculate	72	static
+../MODULE/SMC.c:238:6:Angle_OverZero_Handle	24	static
+../MODULE/SMC.c:253:7:SMC_Control_Loop	32	static
